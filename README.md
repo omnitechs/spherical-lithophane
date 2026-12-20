@@ -4,6 +4,8 @@ Turn one photo into two monochrome STL hemispheres and a joining ring for a back
 
 ![Model preview: 01   /   HANGER, 02   /   BASE, 03   /   RING](preview.png)
 
+Use [version 0.1.1 or later](https://github.com/omnitechs/spherical-lithophane/releases/latest) for updated dependencies.
+
 ## Make your first model
 
 Use Node.js 24. Run in the extracted project directory.

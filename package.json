@@ -1,6 +1,6 @@
 {
   "name": "spherical-lithophane",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "private": true,
   "license": "MIT",
@@ -11,6 +11,6 @@
     "test": "node --test test.mjs"
   },
   "dependencies": {
-    "sharp": "0.34.5"
+    "sharp": "0.35.6"
   }
 }
