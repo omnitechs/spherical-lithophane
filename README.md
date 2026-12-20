@@ -1,5 +1,7 @@
 # Spherical lithophane generator
 
+[English](README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Turn one photo into two monochrome STL hemispheres and a joining ring for a backlit ornament.
 
 ![Model preview: 01   /   HANGER, 02   /   BASE, 03   /   RING](preview.png)
