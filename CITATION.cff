@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when reporting results."
+title: "Spherical lithophane generator"
+authors:
+  - name: OmniTechs
+repository-code: "https://github.com/omnitechs/spherical-lithophane"
+license: MIT
+type: software
